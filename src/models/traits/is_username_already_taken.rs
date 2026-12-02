@@ -8,6 +8,6 @@ pub enum IsUsernameAlreadyTakenError {
 }
 
 #[async_trait]
-pub trait IsUsernameAlreadyTaken {
+pub trait IsUsernameAlreadyTaken: Send + Sync {
     async fn is_username_already_taken(&self) -> Result<bool, IsUsernameAlreadyTakenError>;
 }
