@@ -1,4 +1,5 @@
 mod controllers;
+mod models;
 
 use axum::Router;
 
