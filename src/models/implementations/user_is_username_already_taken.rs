@@ -52,7 +52,12 @@ mod tests {
             .await
             .unwrap();
 
-        assert!(user("alice").is_username_already_taken(&pool).await.unwrap());
+        assert!(
+            user("alice")
+                .is_username_already_taken(&pool)
+                .await
+                .unwrap()
+        );
         assert!(!user("bob").is_username_already_taken(&pool).await.unwrap());
     }
 }
