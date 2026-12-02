@@ -3,7 +3,9 @@ mod controllers;
 use axum::Router;
 
 fn app() -> Router {
-    Router::new().merge(controllers::ping::routes())
+    Router::new()
+        .merge(controllers::ping::routes())
+        .merge(controllers::signup::routes())
 }
 
 #[tokio::main]
